@@ -23,61 +23,59 @@
     <!-- SECTION Rating state -->
 
   
-<section class="rating ">
+<section class="rating" role="region" aria-labelledby="rating-title" >
     <article class="one-star">
       <img 
       src="assets/images/icon-star.svg" 
-      alt="star" 
+      alt="Star icon" 
       width="14"
       height="14">
     </article>
-    <h1 class="title preset2"> How did we do?</h1>
-    <p class="text preset5-regular"> Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
-   <ul class="rating-list">
 
-    <li class="rating-item">
-      <input class="input-point" id="point1" type="radio" name="rating"/>
-      <label for="point1" class="label-point preset5-bold">
-        1
-              </label>
-    </li>
+    <h1 class="title preset2" id="rating-title"> How did we do?</h1>
+        <p class="text preset5-regular" id="rating-description"> Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+    
+        <fieldset aria-describedby="rating-description">
+      <legend class="sr-only">Rate our service</legend>
+      
+      <ul class="rating-list">
 
-    <li class="rating-item">
-      <input class="input-point" id="point2" type="radio" name="rating"/>
-      <label for="point2" class="label-point preset5-bold">
-        2
-       </label>
-    </li>
+       <li class="rating-item">
+         <input class="input-point" id="point1" type="radio" name="rating" value="1"/>
+         <label for="point1" class="label-point preset5-bold"> 1  </label>
+       </li>
+
+       <li class="rating-item">
+         <input class="input-point" id="point2" type="radio" name="rating" value="2"/>
+         <label for="point2" class="label-point preset5-bold">2</label>
+       </li>
 
       <li class="rating-item">   
-         <input class="input-point" id="point3" type="radio" name="rating"/> 
-          <label for="point3" class="label-point preset5-bold">
-             3
-           </label>
+         <input class="input-point" id="point3" type="radio" name="rating" value="3"/> 
+          <label for="point3" class="label-point preset5-bold"> 3 </label>
       </li>
+
       <li class="rating-item">
-         <input class="input-point" id="point4" type="radio" name="rating"/>
-         <label for="point4" class="label-point preset5-bold">
-           4
-         </label>
-    </li>
-        <li class="rating-item">
-          <input class="input-point" id="point5" type="radio" name="rating"/>
-           <label for="point5" class="label-point preset5-bold">
-              5
-           </label>
-    </li>
+         <input class="input-point" id="point4" type="radio" name="rating" value="4"/>
+         <label for="point4" class="label-point preset5-bold"> 4 </label>
+      </li>
+
+      <li class="rating-item">
+          <input class="input-point" id="point5" type="radio" name="rating" value="5"/>
+           <label for="point5" class="label-point preset5-bold"> 5  </label>
+      </li>
    </ul>
-   <button class="btn-submit preset5-bold" >SUBMIT</button>
+    </fieldset>
+   <button class="btn-submit preset5-bold" aria-label="Submit your rating">SUBMIT</button>
   </section>
 
     <!-- SECTION Thank you -->
-  <section class="thank hidden">
+  <section class="thank hidden" role="region" aria-labelledby="thank-title">
 
       <img 
       class="img-calculator"
       src="assets/images/illustration-thank-you.svg" 
-      alt="Calculator picture" 
+      alt="Thank you illustration" 
       width="144"
       height="96">
 
@@ -85,7 +83,7 @@
          You selected <span class="choice"></span> out of 5
       </p>
 
-      <h2 class="thank-you preset2">Thank you!</h2>
+      <h2 id="thank-title" class="thank-you preset2">Thank you!</h2>
 
       <p class="text-thank preset5-regular"> 
          We appreciate you taking the time to give a rating.
