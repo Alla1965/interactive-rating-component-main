@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+<title>Frontend Mentor | Interactive rating component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <link rel="stylesheet" href="assets/css/style-design.css" />
+    <link rel="stylesheet" href="assets/css/style-main.css" />
+
+</head>
+<body>
+
+   <main class="main-container">
+
+    <!-- SECTION Rating state -->
+
+  
+<section class="rating ">
+    <article class="one-star">
+      <img 
+      src="assets/images/icon-star.svg" 
+      alt="star" 
+      width="14"
+      height="14">
+    </article>
+    <h1 class="title preset2"> How did we do?</h1>
+    <p class="text preset5-regular"> Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+   <ul class="rating-list">
+
+    <li class="rating-item">
+      <input class="input-point" id="point1" type="radio" name="rating"/>
+      <label for="point1" class="label-point preset5-bold">
+        1
+              </label>
+    </li>
+
+    <li class="rating-item">
+      <input class="input-point" id="point2" type="radio" name="rating"/>
+      <label for="point2" class="label-point preset5-bold">
+        2
+       </label>
+    </li>
+
+      <li class="rating-item">   
+         <input class="input-point" id="point3" type="radio" name="rating"/> 
+          <label for="point3" class="label-point preset5-bold">
+             3
+           </label>
+      </li>
+      <li class="rating-item">
+         <input class="input-point" id="point4" type="radio" name="rating"/>
+         <label for="point4" class="label-point preset5-bold">
+           4
+         </label>
+    </li>
+        <li class="rating-item">
+          <input class="input-point" id="point5" type="radio" name="rating"/>
+           <label for="point5" class="label-point preset5-bold">
+              5
+           </label>
+    </li>
+   </ul>
+   <button class="btn-submit preset5-bold" >SUBMIT</button>
+  </section>
+
+    <!-- SECTION Thank you -->
+  <section class="thank hidden">
+
+      <img 
+      class="img-calculator"
+      src="assets/images/illustration-thank-you.svg" 
+      alt="Calculator picture" 
+      width="144"
+      height="96">
+
+      <p class="selected preset5-regular"> 
+         You selected <span class="choice"></span> out of 5
+      </p>
+
+      <h2 class="thank-you preset2">Thank you!</h2>
+
+      <p class="text-thank preset5-regular"> 
+         We appreciate you taking the time to give a rating.
+         If you ever need more support, 
+         don't hesitate to get in touch!
+       </p>
+
+  </section>
+  </main>
+
+  
+  
+  <footer class="attribution">
+    <span>
+    Challenge by
+    <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="link">
+      Frontend Mentor
+    </a>.
+  </span>
+
+  <span>
+    Coded by
+    <a href="#" class="link">Savranska Alla</a>.
+  </span>
+  </footer>
+   <script src="./assets/js/main.js" type="module"></script>
+</body>
+</html>

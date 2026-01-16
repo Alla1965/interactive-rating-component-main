@@ -1,0 +1,130 @@
+/* ===== CSS RESET / NORMALIZE ===== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  border: none;
+    font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* input {
+  font: inherit;
+} */
+
+.hidden {
+    display: none;
+}
+
+
+:root {
+  --fw-bold: 700;
+  --fw-semi-bold: 600;
+  --fw-regular: 400;
+ 
+
+  --font-italic: italic;
+
+ --color-orange-500: hsl(25, 97%, 53%);
+
+ --color-white: #ffffff;
+
+ --color-black: black;
+
+--color-grey-500: hsl(217, 12%, 63%);
+ --color-grey-900: hsl(213, 19%, 18%);
+ --color-grey-950: hsl(216, 12%, 8%);
+ 
+ }
+
+body {
+  font-family: "Overpass", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  font-weight: var(--fw-bold);
+  background-color: var(--color-grey-950); 
+   
+      display: flex;
+      flex-direction: column;
+  justify-content: center; /* горизонталь */
+  align-items: center;     /* вертикаль */
+
+ }
+
+
+/* Typography */
+
+.preset1 {
+  font-size: 28px;
+  line-height: 2.188;
+}
+.preset2 {
+  font-size: 24px;
+  line-height: 1.875;
+}
+
+.preset3 {
+  font-size: 16px;
+  letter-spacing: 0.0125;
+}
+
+.preset4 {
+   font-size: 15px;
+  line-height: 1.188;
+    letter-spacing: 0.125;
+}
+.preset4-regular {
+  font-size: 15px;
+   font-weight: var(--fw-regular);
+}
+.preset5-bold {
+  line-height: 1.125;
+   letter-spacing: 0.117;
+}
+.preset5-semi-bold {
+  line-height: 1.5;
+  font-weight: var(--fw-semi-bold);
+}
+.preset5-regular {
+    line-height: 1.375;
+    letter-spacing: 0.011;
+    font-weight: var(--fw-regular);
+}
+.preset6 {
+  font-size: 20px;
+  line-height: 1.5;
+  font-style: var(--font-italic);
+}
